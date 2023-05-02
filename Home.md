@@ -1,6 +1,6 @@
 # Welcome to the Solid-Sniffle wiki!
 
-### Roadmap of Python Programs:
+### Roadmap of Python Machine Learning:
 
 1. Introduction to Machine Learning:
 * Definition of Machine Learning
