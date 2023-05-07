@@ -1,1 +1,3 @@
 # Welcome to the Solid-Sniffle wiki!
+
+This project is an open source machine learning project using Python. It includes a variety of supervised and unsupervised learning algorithms, such as regression, classification, clustering, and more. The project also includes the use of various Python libraries such as Scikit-learn, TensorFlow, and Keras to develop and evaluate models. It also includes a wide range of data sources for training and testing, including images, text, and audio. The project provides a comprehensive set of tools and resources for developers to build and deploy machine learning models.
